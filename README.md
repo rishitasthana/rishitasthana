@@ -1,7 +1,5 @@
 <img src="./banner.svg" width="100%" alt="Rishit" />
 
-![Rishit Asthana: B.Tech CSE at SRM IST](./intro-radar.svg)
-
 ## Socials:
 [![LinkedIn](./social-key-linkedin.svg)](https://www.linkedin.com/in/rishit-asthana-437465296/) [![Email](./social-key-email.svg)](mailto:asthanarishit@gmail.com)
 
